@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-02T10:15:20.305359",
+  "cached_at": "2026-12-03T14:35:09.237272",
   "startups": [
     {
       "name": "Brumate",
@@ -44,24 +44,7 @@
       "source": "Starter Story",
       "source_url": "https://www.starterstory.com",
       "article_url": "https://www.starterstory.com/stories/i-built-3-apps-to-100k-month-this-is-my-playbook",
-      "published_date": "2026-11-25",
-      "founder": "",
-      "tags": [
-        "bootstrapped",
-        "interview",
-        "vetted"
-      ]
-    },
-    {
-      "name": "How I Built It 600K Month Saas",
-      "monthly_revenue": 600000.0,
-      "revenue_display": "$600K/mo",
-      "arr_display": "$7.2M ARR",
-      "description": "How I Built It: $600K/Month",
-      "source": "Starter Story",
-      "source_url": "https://www.starterstory.com",
-      "article_url": "https://www.starterstory.com/stories/how-i-built-it-600k-month-saas",
-      "published_date": "2026-11-18",
+      "published_date": "2026-11-24",
       "founder": "",
       "tags": [
         "bootstrapped",
