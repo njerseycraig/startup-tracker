@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-08T23:11:19.649954",
+  "cached_at": "2026-12-10T02:29:49.782390",
   "startups": [
     {
       "name": "Brumate",
@@ -28,23 +28,6 @@
       "source_url": "https://www.starterstory.com",
       "article_url": "https://www.starterstory.com/stories/supademo",
       "published_date": "",
-      "founder": "",
-      "tags": [
-        "bootstrapped",
-        "interview",
-        "vetted"
-      ]
-    },
-    {
-      "name": "I Built 3 Apps To 100K Month This Is My Playbook",
-      "monthly_revenue": 100000.0,
-      "revenue_display": "$100K/mo",
-      "arr_display": "$1.2M ARR",
-      "description": "I Built 3 Apps to $100K/month:",
-      "source": "Starter Story",
-      "source_url": "https://www.starterstory.com",
-      "article_url": "https://www.starterstory.com/stories/i-built-3-apps-to-100k-month-this-is-my-playbook",
-      "published_date": "2026-11-24",
       "founder": "",
       "tags": [
         "bootstrapped",
