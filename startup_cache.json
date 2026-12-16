@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-16T05:37:45.328378",
+  "cached_at": "2026-12-16T20:50:03.644538",
   "startups": [
     {
       "name": "Brumate",
@@ -27,6 +27,23 @@
       "source": "Starter Story",
       "source_url": "https://www.starterstory.com",
       "article_url": "https://www.starterstory.com/stories/supademo",
+      "published_date": "",
+      "founder": "",
+      "tags": [
+        "bootstrapped",
+        "interview",
+        "vetted"
+      ]
+    },
+    {
+      "name": "My Saas Makes 150K Mrr Here S My Exact Playbook",
+      "monthly_revenue": 150000.0,
+      "revenue_display": "$150K/mo",
+      "arr_display": "$1.8M ARR",
+      "description": "My SaaS Makes $150K",
+      "source": "Starter Story",
+      "source_url": "https://www.starterstory.com",
+      "article_url": "https://www.starterstory.com/stories/my-saas-makes-150k-mrr-here-s-my-exact-playbook",
       "published_date": "",
       "founder": "",
       "tags": [
