@@ -1,6 +1,23 @@
 {
-  "cached_at": "2026-12-27T17:49:48.990569",
+  "cached_at": "2026-12-28T22:02:19.958344",
   "startups": [
+    {
+      "name": "Vidovo",
+      "monthly_revenue": 300000.0,
+      "revenue_display": "$300K/mo",
+      "arr_display": "$3.6M ARR",
+      "description": "I Started This Business In College. It's About To Hit $5M ARR",
+      "source": "Starter Story",
+      "source_url": "https://www.starterstory.com",
+      "article_url": "https://www.starterstory.com/stories/i-started-this-business-in-college-it-s-about-to-hit-5m-arr",
+      "published_date": "2026-12-26",
+      "founder": "",
+      "tags": [
+        "bootstrapped",
+        "interview",
+        "vetted"
+      ]
+    },
     {
       "name": "CutAI",
       "monthly_revenue": 600000.0,
